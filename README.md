@@ -1,12 +1,14 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-sabit.svg">
-  <img src="./assets/banner.svg" width="100%" alt="Oğuzhan, web ve mobil yazılım geliştirici">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/matrix-sabit.svg">
+  <img src="./assets/matrix.svg" width="100%" alt="Oğuzhan, web ve mobil yazılım geliştirici">
 </picture>
 
-### Merhaba, ben Oğuzhan
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-sabit.svg">
+  <img src="./assets/terminal.svg" width="100%" alt="Oğuzhan, yazılım geliştirici. Web ve mobil uygulamalar. Diller: TypeScript, C#, JavaScript, Dart, PHP, SQL">
+</picture>
 
-Web ve mobil uygulamalar geliştiriyorum. En çok TypeScript ve C# ile çalışıyorum.
-
-### Kullandığım diller
-
-<img src="./assets/diller.svg" width="100%" alt="TypeScript, C#, JavaScript, Dart, PHP, SQL">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/yilan-sabit.svg">
+  <img src="./assets/yilan.svg" width="100%" alt="GitHub katkı grafiğimdeki kareleri yiyen yılan">
+</picture>
