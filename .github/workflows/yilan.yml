@@ -1,0 +1,25 @@
+name: Yılanı güncelle
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # her gün 06:17 (Türkiye)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 scripts/yilan.py "$GITHUB_REPOSITORY_OWNER" assets
+      - name: Değişiklik varsa kaydet
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Yılanı güncelle"
+          git push
